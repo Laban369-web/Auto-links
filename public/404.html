@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TREAS AUTO LINKS</title>
+    <script>
+      // Preserve hash/path and redirect to the nearest root index.html on GitHub Pages
+      (function () {
+        var pathSegments = window.location.pathname.split('/').filter(Boolean);
+        var base = pathSegments.length > 0 ? '/' + pathSegments[0] + '/' : '/';
+        window.location.replace(base + window.location.search + window.location.hash);
+      })();
+    </script>
+  </head>
+  <body style="background:#050507;color:#f4f4f8;margin:0;font-family:sans-serif;">
+  </body>
+</html>
