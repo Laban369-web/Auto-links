@@ -1,0 +1,6 @@
+{
+  "name": "TREAS AUTO LINKS",
+  "description": "Create, manage and track all your social media links in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
